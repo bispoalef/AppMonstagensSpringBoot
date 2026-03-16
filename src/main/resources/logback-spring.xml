@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/base.xml"/>
+    <springProfile name="docker">
+        <appender name="logstash" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+            <destination>${URL_LOGSTASH}</destination>
+            <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+                <customFields>{"aplicacao":"scrq-spring","ambiente":"${API_AMBIENTE}"}</customFields>
+            </encoder>
+        </appender>
+        <root level="info">
+            <appender-ref ref="logstash" />
+        </root>
+    </springProfile>
+</configuration>

@@ -1,0 +1,67 @@
+{"properties": [
+  {
+    "name": "api.base-url.gateway",
+    "type": "java.lang.String",
+    "description": "URL base do Gateway"
+  },
+  {
+    "name": "api.chave.token",
+    "type": "java.lang.String",
+    "description": "Chave para obter o token"
+  },
+  {
+    "name": "api.base-url.corp",
+    "type": "java.lang.String",
+    "description": "URL base do Corporativo"
+  },
+  {
+    "name": "fazendario.datasource.jdbc-url",
+    "type": "java.lang.String",
+    "description": "URL JDBC do banco de dados fazendário"
+  },
+  {
+    "name": "fazendario.datasource.username",
+    "type": "java.lang.String",
+    "description": "Usuário do banco de dados fazendário"
+  },
+  {
+    "name": "fazendario.datasource.password",
+    "type": "java.lang.String",
+    "description": "Senha do banco de dados fazendário"
+  },
+  {
+    "name": "fazendario.datasource.minimum-idle",
+    "type": "java.lang.Integer",
+    "description": "Número mínimo de conexões inativas com o banco de dados"
+  },
+  {
+    "name": "fazendario.datasource.maximum-pool-size",
+    "type": "java.lang.Integer",
+    "description": "Número máximo de conexões com o banco de dados"
+  },
+  {
+    "name": "fazendario.datasource.idle-timeout",
+    "type": "java.lang.Integer",
+    "description": "Quantidade máxima de tempo que uma conexão com o banco de dados pode permanecer inativa"
+  },
+  {
+    "name": "fazendario.datasource.max-lifetime",
+    "type": "java.lang.Integer",
+    "description": "Tempo de vida máximo de uma conexão com o banco de dados"
+  },
+  {
+    "name": "fazendario.datasource.connection-timeout",
+    "type": "java.lang.Integer",
+    "description": "Tempo máximo de espera por uma conexão com o banco de dados"
+  },
+  {
+    "name": "project.version",
+    "type": "java.lang.String",
+    "description": "Versão do projeto"
+  },
+  {
+    "name": "api.base-url.sic",
+    "type": "java.lang.String",
+    "description": "A description for 'api.base-url.sic'"
+  }
+]}

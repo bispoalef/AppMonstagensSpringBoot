@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    active: local
+
+project:
+  version: "1.0.0"
+
+portal:
+  sistema: AppMontagem
+springdoc:
+  swagger-ui:
+    showExtensions: true
+server:
+  error:
+    include-message: always
