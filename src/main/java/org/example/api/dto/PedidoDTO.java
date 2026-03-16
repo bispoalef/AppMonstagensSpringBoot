@@ -1,5 +1,6 @@
 package org.example.api.dto;
 
+import jakarta.validation.Valid;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 

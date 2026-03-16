@@ -4,7 +4,6 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.example.api.dto.PedidoDTO;
-import org.example.domain.entity.Pedido;
 import org.example.domain.service.PedidoService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -35,10 +34,8 @@ public class PedidoController {
             @RequestHeader("X-Usuario-Id") Long clienteId,
             @Valid @RequestBody PedidoDTO.Request.NovoLeilao request) {
 
-        Pedido pedidoSalvo = pedidoService.criarPedidoLeilao(clienteId, request);
-
-        // Retornamos 201 Created e o ID do pedido gerado
-        return ResponseEntity.status(HttpStatus.CREATED).body(pedidoSalvo.getId());
+        Long pedidoId = pedidoService.criarPedidoLeilao(clienteId, request);
+        return ResponseEntity.status(HttpStatus.CREATED).body(pedidoId);
     }
 
     @PostMapping("/loja")
@@ -46,9 +43,8 @@ public class PedidoController {
             @RequestHeader("X-Usuario-Id") Long lojaId,
             @Valid @RequestBody PedidoDTO.Request.NovaLojaFixo request) {
 
-        Pedido pedidoSalvo = pedidoService.criarPedidoLoja(lojaId, request);
-
-        return ResponseEntity.status(HttpStatus.CREATED).body(pedidoSalvo.getId());
+        Long pedidoId = pedidoService.criarPedidoLoja(lojaId, request);
+        return ResponseEntity.status(HttpStatus.CREATED).body(pedidoId);
     }
 
     // --- Endpoints de Listagem (Para o App) ---
